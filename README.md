@@ -45,7 +45,7 @@
 <!-- wisdom:start -->
 > Programs must be written for people to read. — Harold Abelson
 
-*Updated on 2026-12-16 UTC*
+*Updated on 2026-12-17 UTC*
 <!-- wisdom:end -->
 
 ---
