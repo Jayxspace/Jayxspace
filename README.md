@@ -43,9 +43,9 @@
 
 ## ✍️ Jay’s Coding Wisdom
 <!-- wisdom:start -->
-> Simplicity is the soul of efficiency. — Austin Freeman
+> Programs must be written for people to read. — Harold Abelson
 
-*Updated on 2026-12-24 UTC*
+*Updated on 2026-12-25 UTC*
 <!-- wisdom:end -->
 
 ---
